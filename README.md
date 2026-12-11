@@ -37,4 +37,4 @@ Python, requests, BeautifulSoup, pandas, SQLite, SQL, matplotlib, Jupyter.
 
 ## Autor
 
-Carlos
+Carlos L. · Analista de datos junior · https://www.workana.com/freelancer/2ebbd45a1811308fb2f2f3f5ea591fa6
